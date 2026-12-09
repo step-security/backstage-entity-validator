@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "RoadieHQ/backstage-entity-validator",
-    "synced_tag": "v0.5.0",
-    "synced_commit": "d39db2335a810aed3175c5ba9b86b89b7c7286c1",
+    "synced_tag": "v0.6.0",
+    "synced_commit": "421bdcd5e3e400ef1913eb16d4f9dacdc5016801",
     "archived": false
   },
   "build": {

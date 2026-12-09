@@ -1,13 +1,17 @@
 {
   "name": "@step-security/backstage-entity-validator",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "author": "step-security",
+  "publisher": "step-security",
   "description": "Backstage entity validator",
   "main": "dist/index.js",
   "license": "Apache-2.0",
-  "private": false,
+  "private": true,
   "homepage": "https://github.com/step-security/backstage-entity-validator",
-  "repository": "https://github.com/step-security/backstage-entity-validator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/step-security/backstage-entity-validator.git"
+  },
   "scripts": {
     "validate": "node src/index.js",
     "prepare": "ncc build src/index.js -o dist --source-map --license licenses.txt",
@@ -19,7 +23,7 @@
     "@roadiehq/roadie-backstage-entity-validator": "^2.8.3",
     "ajv": "^8.12.0",
     "ajv-formats": "^3.0.1",
-    "axios": "^1.15.2",
+    "axios": "^1.22.0",
     "glob": "^13.0.0",
     "js-yaml": "^4.1.0",
     "minimist": "^1.2.8"
@@ -32,5 +36,12 @@
     "backstage",
     "validation",
     "linting"
-  ]
+  ],
+  "bugs": {
+    "url": "https://github.com/step-security/backstage-entity-validator/issues"
+  },
+  "engines": {
+    "node": ">=24",
+    "yarn": ">=1"
+  }
 }
